@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ХРОНОС — Летопись России</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="logo">ЛЕТОПИСЬ РОССИИ</div>
+
+        <nav>
+            <a href="#about">О проекте</a>
+            <a href="#epochs">Исторические эпохи</a>
+            <a href="#quiz">Викторина</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-image"></section>
+
+<section class="hero-content" id="about">
+    <p class="eyebrow">ЛЕТОПИСЬ РОССИИ ОТ ДРЕВНОСТИ ДО НАШИХ ДНЕЙ</p>
+    <h1>ХРОНОС</h1>
+    <p class="hero-text">
+        От древнейших времён до наших дней.
+        Проверь свои знания о прошлом нашей страны.
+    </p>
+    <a class="start-button" href="#quiz">Начать викторину</a>
+</section>
+
+        <section id="epochs">
+            <h2>Исторические эпохи</h2>
+
+            <div class="epoch-grid">
+
+                <div class="epoch-card">
+                    <span>01</span>
+                    <h3>Древнейшие времена</h3>
+                    <p>Первые люди, древние культуры и племена на территории России.</p>
+                </div>
+
+                <div class="epoch-card">
+                    <span>02</span>
+                    <h3>Древняя Русь</h3>
+                    <p>Возникновение Руси, князья, крещение и развитие государства.</p>
+                </div>
+
+                <div class="epoch-card">
+                    <span>03</span>
+                    <h3>Раздробленность и Орда</h3>
+                    <p>Удельные княжества, монгольское нашествие и борьба за независимость.</p>
+                </div>
+
+                <div class="epoch-card">
+                    <span>04</span>
+                    <h3>Объединение Руси</h3>
+                    <p>Возвышение Москвы и объединение русских земель.</p>
+                </div>
+
+                <div class="epoch-card">
+                    <span>05</span>
+                    <h3>Русское государство</h3>
+                    <p>Иван Грозный, Смутное время и становление династии Романовых.</p>
+                </div>
+
+                <div class="epoch-card">
+                    <span>06</span>
+                    <h3>Российская империя</h3>
+                    <p>Реформы Петра I, войны, императоры и развитие империи.</p>
+                </div>
+
+                <div class="epoch-card">
+                    <span>07</span>
+                    <h3>Революции и перемены</h3>
+                    <p>Революции 1905 и 1917 годов, падение монархии и Гражданская война.</p>
+                </div>
+
+                <div class="epoch-card">
+                    <span>08</span>
+                    <h3>Советский Союз</h3>
+                    <p>Создание СССР, индустриализация, Великая Отечественная война и распад Союза.</p>
+                </div>
+
+                <div class="epoch-card">
+                    <span>09</span>
+                    <h3>Российская Федерация</h3>
+                    <p>История современной России с 1991 года до наших дней.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="quiz">
+    <h2>Проверь свои знания</h2>
+
+    <div class="quiz-container">
+        <div id="question-number"></div>
+
+        <div id="question-image"></div>
+
+        <h3 id="question-text"></h3>
+
+        <div id="answer-buttons"></div>
+
+        <div id="explanation"></div>
+
+        <button id="next-button">Следующий вопрос</button>
+    </div>
+</section>
+    </main>
+
+</body>
+<script src="script.js"></script>
+</html>
