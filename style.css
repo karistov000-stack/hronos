@@ -262,7 +262,7 @@ section h2 {
 }
 
 #next-button {
-    display: none;
+    display: block;
     margin: 25px auto 0;
     padding: 16px 35px;
     background: linear-gradient(135deg, #e2c36e, #a77c28);
